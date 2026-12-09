@@ -1,16 +1,85 @@
-# React + Vite
+🎬 CineLoop – Movie Discovery Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Discover Movies. Explore Stories.**
 
-Currently, two official plugins are available:
+CineLoop is a modern movie discovery platform designed to help users explore movies, discover trending titles, and learn more about their favourite films through a clean and intuitive interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 🎥 Explore and discover movies.
+- 🔥 Browse trending and popular movies.
+- ⭐ Discover top-rated movies.
+- 🆕 Explore upcoming movie releases.
+- 🔍 Search for movies.
+- 📖 View detailed movie information.
+- 📱 Responsive design for different screen sizes.
+- 🎨 Modern and user-friendly interface.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies Used
 
-## Expanding the ESLint configuration
+- **Frontend:** React.js
+- **Build Tool:** Vite
+- **Programming Language:** JavaScript
+- **Styling:** CSS3
+- **API:** Movie Database API (TMDB), if configured
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Project Structure
+
+```text
+CineLoop/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── pages/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+├── index.html
+├── package.json
+└── README.md
+```
+
+## 🚀 Getting Started
+
+Follow these steps to run CineLoop locally.
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/shravan-tawde/CineLoop.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd CineLoop
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## 🎯 Project Goal
+
+The goal of CineLoop is to build an engaging movie discovery experience while developing practical skills in React, component-based architecture, API integration, and responsive web development.
+
+## 👨‍💻 Developer
+
+**Shravan Tawde**
+
+GitHub: [@shravan-tawde](https://github.com/shravan-tawde)
+
+---
+
+*Built with React and a passion for movies.* 🎬
